@@ -5,7 +5,7 @@ plugins {
    `java-library`
 
     id("com.gradleup.shadow") version "9.6.1"
-    id("com.diffplug.spotless") version "8.10.4"
+    id("com.diffplug.spotless") version "8.12.0"
 
     idea
     eclipse
