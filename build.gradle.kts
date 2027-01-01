@@ -39,7 +39,7 @@ dependencies {
     compileOnly("net.md-5:bungeecord-api:1.21-R0.4")
     compileOnly("com.mojang:authlib:1.5.25")
     compileOnly("com.fastasyncworldedit:FastAsyncWorldEdit-Bukkit")
-    implementation("net.lingala.zip4j:zip4j:2.11.6")
+    implementation("net.lingala.zip4j:zip4j:2.12.0")
     implementation("org.bstats:bstats-bukkit:3.2.1")
     implementation("org.bstats:bstats-base:3.2.1")
 }
